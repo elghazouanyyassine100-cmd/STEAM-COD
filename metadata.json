@@ -1,0 +1,5 @@
+{
+  "name": "Yassine steam",
+  "description": "Enhanced Game Asset Management Tool for Steam. Features automated manifest generation, asset vaulting, and network synchronization simulation.",
+  "requestFramePermissions": []
+}

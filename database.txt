@@ -1,0 +1,323 @@
+99931:007 First Light:40.0 GB
+1966900:20 Minutes Till Dawn:0.5 GB
+251570:7 Days to Die:15.0 GB
+504230:ACE COMBAT™ 7: SKIES UNKNOWN:50.0 GB
+221380:Age of Empires II:30.5 GB
+99928:Alan Wake 2:70.0 GB
+1419670:Alan Wake Remastered:20.0 GB
+19680:Alice: Madness Returns:8.5 GB
+214490:Alien: Isolation:35.0 GB
+270880:American Truck Simulator:12.0 GB
+945360:Among Us:0.2 GB
+99937:Anno 117: Pax Romana:50.0 GB
+1172470:Apex Legends:60.0 GB
+1167450:ARC Raiders:45.0 GB
+2378170:ARK: Survival Ascended:150.0 GB
+346110:ARK: Survival Evolved:125.0 GB
+1888160:ARMORED CORE™ VI FIRES OF RUBICON™:60.0 GB
+242050:Assassin's Creed Black Flag Resynced:30.0 GB
+33230:Assassin's Creed II:8.2 GB
+99935:Assassin’s Creed Shadows:80.0 GB
+2208920:Assassin's Creed Valhalla:45.0 GB
+244210:Assetto Corsa:15.0 GB
+805550:Assetto Corsa Competizione:50.0 GB
+1195650:Atelier Ryza 2: Lost Legends & the Secret Fairy:25.0 GB
+1996470:Atelier Ryza 3: Alchemist of the End & the Secret Key:50.0 GB
+1121560:Atelier Ryza: Ever Darkness & the Secret Hideout:15.0 GB
+1260320:Avatar: Frontiers of Pandora:90.0 GB
+924970:Back 4 Blood:40.0 GB
+2379780:Balatro:0.1 GB
+1086940:Baldur's Gate 3:150.0 GB
+208650:Batman: Arkham Knight:45.0 GB
+236430:Battlefield 1 Revolution:80.0 GB
+1517290:Battlefield 2042:100.0 GB
+24960:Battlefield 4 Premium Edition:30.0 GB
+99932:Battlefield 6:100.0 GB
+1238810:Battlefield V:90.0 GB
+284160:BeamNG.drive:30.0 GB
+8870:Bioshock Infinite:20.0 GB
+2358720:Black Myth: Wukong:130.0 GB
+774361:Blasphemous:4.0 GB
+99938:Bloodborne:35.0 GB
+960090:Bloons TD 6:2.0 GB
+651470:BLUE REFLECTION:30.0 GB
+397540:Borderlands 3:75.0 GB
+99933:Borderlands 4:80.0 GB
+1942280:Brotato:0.5 GB
+1238080:Burnout™ Paradise Remastered:8.0 GB
+1938090:Call of Duty:125.0 GB
+1934940:Call of Duty: Modern Warfare III:150.0 GB
+1190000:Car Mechanic Simulator 2021:35.0 GB
+604400:Celeste:1.2 GB
+1824220:Chivalry 2:20.0 GB
+255710:Cities: Skylines:4.0 GB
+2630710:Clair Obscur: Expedition 33:45.0 GB
+678960:CODE VEIN:35.0 GB
+1273400:Construction Simulator:35.0 GB
+870780:Control:42.0 GB
+10:Counter-Strike:0.5 GB
+730:Counter-Strike 2:35.6 GB
+240:Counter-Strike: Source:4.0 GB
+1625470:Crimson Desert:60.0 GB
+2516430:Cronos: The New Dawn:40.0 GB
+1158310:Crusader Kings III:8.0 GB
+1313140:Cult of the Lamb:4.0 GB
+268910:Cuphead:4.0 GB
+1091500:Cyberpunk 2077:70.8 GB
+335300:Dark Souls II: Scholar of the First Sin:12.0 GB
+374320:Dark Souls III:25.2 GB
+570940:Dark Souls: Remastered:8.0 GB
+1868140:Dave the Diver:10.0 GB
+1259420:Days Gone:70.0 GB
+221100:DayZ:25.0 GB
+381210:Dead by Daylight:50.0 GB
+588650:Dead Cells:3.0 GB
+1938040:Dead Island 2:45.0 GB
+383180:Dead Island Riptide Definitive Edition:10.0 GB
+2215430:DEATH STRANDING 2: ON THE BEACH:80.0 GB
+548430:Deep Rock Galactic:6.0 GB
+1085660:Destiny 2:105.0 GB
+752590:Detroit: Become Human:45.0 GB
+601500:Devil May Cry 5:35.0 GB
+2344520:Diablo IV:90.0 GB
+681530:DiRT Rally 2.0:100.0 GB
+632470:Disco Elysium:20.0 GB
+1401590:Disney Dreamlight Valley:10.0 GB
+322330:Don't Starve Together:3.0 GB
+782330:Doom Eternal:50.0 GB
+570:Dota 2:45.2 GB
+1222690:Dragon Age: Inquisition:45.0 GB
+678950:DRAGON BALL FighterZ:6.0 GB
+851890:DRAGON BALL Z: KAKAROT:40.0 GB
+1920480:DREDGE:2.0 GB
+534380:Dying Light 2 Stay Human:60.0 GB
+239140:Dying Light: Essentials Edition:40.0 GB
+1066780:Dyson Sphere Program:3.0 GB
+2140330:EA SPORTS FC 24:100.0 GB
+2669320:EA SPORTS FC 25:100.0 GB
+99926:EA SPORTS FC 26:60.0 GB
+2390310:EA SPORTS™ WRC:95.0 GB
+1245620:Elden Ring:60.1 GB
+311690:Enter the Gungeon:2.0 GB
+227300:Euro Truck Simulator 2:12.1 GB
+236850:Europa Universalis IV:6.0 GB
+2488620:F1® 24:100.0 GB
+427520:Factorio:3.0 GB
+1097150:Fall Guys:10.0 GB
+377160:Fallout 4:32.4 GB
+1887720:Far Cry 6:60.0 GB
+1248130:Farming Simulator 22:35.0 GB
+2301650:Farming Simulator 25:45.0 GB
+1811260:FIFA 23:100.0 GB
+99941:Final Fantasy VII Rebirth:150.0 GB
+1462040:FINAL FANTASY VII REMAKE INTERGRADE:100.0 GB
+611500:FINAL FANTASY XV WINDOWS EDITION:155.0 GB
+383870:Firewatch:4.0 GB
+99930:Football Manager 26:10.0 GB
+99940:Fortnite:50.0 GB
+1551360:Forza Horizon 5:110.0 GB
+2440510:Forza Motorsport:118.0 GB
+323190:Frostpunk:25.0 GB
+4000:Garry's Mod:5.0 GB
+1149620:Gas Station Simulator:10.0 GB
+1097840:Gears 5:80.0 GB
+99943:Genshin Impact:100.0 GB
+1139900:Ghostrunner:22.0 GB
+1350170:Goat Simulator 3:12.0 GB
+1593500:God of War:68.4 GB
+2322010:God of War Ragnarök:190.0 GB
+1496790:Gotham Knights:45.0 GB
+881020:Granblue Fantasy: Relink:90.0 GB
+271590:Grand Theft Auto V:108.2 GB
+1307710:GRID Legends:50.0 GB
+1384160:GUILTY GEAR -STRIVE-:25.0 GB
+1148590:Gunfire Reborn:4.0 GB
+1145360:Hades:15.0 GB
+1145350:Hades II:10.0 GB
+70:Half-Life:0.5 GB
+220:Half-Life 2:6.5 GB
+1240440:Halo Infinite:50.0 GB
+394360:Hearts of Iron IV:18.0 GB
+730610:Hell Let Loose:30.0 GB
+1659040:HITMAN World of Assassination:60.0 GB
+990080:Hogwarts Legacy:85.0 GB
+367520:Hollow Knight:9.0 GB
+2420110:Horizon Forbidden West:120.0 GB
+1271700:HOT WHEELS UNLEASHED:22.0 GB
+2051120:HOT WHEELS UNLEASHED™ 2 - Turbocharged:30.0 GB
+219150:Hotline Miami:0.6 GB
+274170:Hotline Miami 2: Wrong Number:0.6 GB
+613100:House Flipper:6.0 GB
+1190970:House Flipper 2:20.0 GB
+1092790:Inscryption:3.0 GB
+581320:Insurgency: Sandstorm:35.0 GB
+1556790:Isonzo:20.0 GB
+1426210:It Takes Two:50.0 GB
+99936:Jurassic World Evolution 3:40.0 GB
+460950:Katana ZERO:0.2 GB
+220200:Kerbal Space Program:4.0 GB
+2552430:KINGDOM HEARTS -HD 1.5+2.5 ReMIX-:60.0 GB
+99942:Kingdom Hearts III:75.0 GB
+550:Left 4 Dead 2:13.0 GB
+99934:LEGO Batman: Legacy of the Dark Knight:15.0 GB
+1627720:Lies of P:35.0 GB
+2511510:Like a Dragon: Infinite Wealth:82.0 GB
+1805480:Like a Dragon: Ishin!:60.0 GB
+1501750:Lords of the Fallen:45.0 GB
+2058750:Lost Judgment:60.0 GB
+997070:Marvel's Avengers:110.0 GB
+1088850:Marvel's Guardians of the Galaxy:80.0 GB
+1817070:Marvel's Spider-Man Remastered:75.0 GB
+1817190:Marvel’s Spider-Man: Miles Morales:40.0 GB
+1328670:Mass Effect Legendary Edition:110.0 GB
+784080:MechWarrior 5: Mercenaries:55.0 GB
+2124490:Metaphor: ReFantazio:50.0 GB
+1250410:Microsoft Flight Simulator 40th Anniversary Edition:150.0 GB
+17410:Mirror's Edge:8.0 GB
+1233570:Mirror's Edge™ Catalyst:25.0 GB
+1446780:Monster Hunter Rise:31.4 GB
+2246340:Monster Hunter Wilds:100.0 GB
+582010:Monster Hunter: World:48.0 GB
+1105890:Monster Train:2.0 GB
+1449850:Mortal Kombat 1:100.0 GB
+1112810:Mortal Shell:12.0 GB
+261550:Mount & Blade II: Bannerlord:60.0 GB
+675010:MudRunner:1.0 GB
+554620:My Friend Pedro:4.0 GB
+516750:My Summer Car:1.0 GB
+349040:NARUTO SHIPPUDEN: Ultimate Ninja STORM 4:40.0 GB
+1171340:Need for Speed Heat:30.0 GB
+1262580:Need for Speed Most Wanted:10.0 GB
+1849580:Need for Speed™ Unbound:50.0 GB
+1113560:NieR Replicant ver.1.22474487139...:25.0 GB
+524220:Nier: Automata:45.0 GB
+1030840:Nioh 2 - The Complete Edition:80.0 GB
+485510:Nioh: Complete Edition:80.0 GB
+242680:Nuclear Throne:0.3 GB
+1382330:One Piece Odyssey:35.0 GB
+261570:Ori and the Blind Forest:8.0 GB
+1057090:Ori and the Will of the Wisps:20.0 GB
+753640:Outer Wilds:8.0 GB
+1128920:Overcooked! 2:8.0 GB
+2357570:Overwatch 2:50.0 GB
+444090:Palworld:40.0 GB
+238960:Path of Exile:40.0 GB
+218620:PAYDAY 2:40.0 GB
+99929:PC Building Simulator 2:10.0 GB
+2161700:Persona 3 Reload:30.0 GB
+1113000:Persona 4 Golden:14.0 GB
+1687950:Persona 5 Royal:38.0 GB
+739630:Phasmophobia:21.0 GB
+400:Portal:1.0 GB
+620:Portal 2:12.3 GB
+1290000:PowerWash Simulator:25.0 GB
+895870:Project Wingman:16.0 GB
+108600:Project Zomboid:5.0 GB
+578080:PUBG: Battlegrounds:30.0 GB
+359550:Rainbow Six Siege:60.0 GB
+1895880:Ratchet & Clank: Rift Apart:75.0 GB
+1144200:Ready or Not:50.0 GB
+1174180:Red Dead Redemption 2:119.5 GB
+1282100:Remnant II:80.0 GB
+617290:Remnant: From the Ashes:40.0 GB
+222480:Resident Evil:16.0 GB
+339300:Resident Evil 0:13.0 GB
+883710:Resident Evil 2 Remake:26.0 GB
+952060:Resident Evil 3 Remake:25.0 GB
+2050650:Resident Evil 4 Remake:55.0 GB
+21690:Resident Evil 5:15.0 GB
+221040:Resident Evil 6:16.0 GB
+418370:Resident Evil 7 Biohazard:24.0 GB
+99927:Resident Evil Requiem:55.0 GB
+232090:Resident Evil Revelations:13.0 GB
+287290:Resident Evil Revelations 2:23.0 GB
+1196590:Resident Evil Village:35.0 GB
+1493710:Returnal:60.0 GB
+1650010:RIDE 5:50.0 GB
+294100:RimWorld:1.0 GB
+418460:Rising Storm 2: Vietnam:60.0 GB
+632360:Risk of Rain 2:4.0 GB
+692890:Roboquest:6.0 GB
+252950:Rocket League:20.0 GB
+1253920:Rogue Legacy 2:2.0 GB
+252490:Rust:24.8 GB
+1426640:Sackboy: A Big Adventure:60.0 GB
+206420:Saints Row: The Third:7.5 GB
+526870:Satisfactory:30.0 GB
+774490:SCARLET NEXUS:50.0 GB
+1172620:Sea of Thieves:102.0 GB
+814380:Sekiro: Shadows Die Twice:25.0 GB
+750920:Shadow of the Tomb Raider:40.0 GB
+1134040:Sherlock Holmes Chapter One:28.0 GB
+1934970:Sherlock Holmes The Awakened:25.0 GB
+2119270:Shin Megami Tensei V: Vengeance:30.0 GB
+289070:Sid Meier’s Civilization VI:12.0 GB
+1295660:Sid Meier's Civilization VII:25.0 GB
+1818750:Sifu:20.0 GB
+646570:Slay the Spire:1.0 GB
+433340:Slime Rancher:1.0 GB
+1465360:SnowRunner:20.0 GB
+1777620:Soul Hackers 2:22.0 GB
+418530:Spelunky 2:0.6 GB
+1817100:Spider-Man 2:90.0 GB
+393380:Squad:65.0 GB
+2153340:Star Trek: Resurgence:16.0 GB
+1237950:STAR WARS Battlefront II:60.0 GB
+413150:Stardew Valley:0.6 GB
+1716740:Starfield:125.0 GB
+495420:State of Decay 2: Juggernaut Edition:30.0 GB
+1283410:Steelrising:67.0 GB
+281990:Stellaris:30.0 GB
+1364780:Street Fighter 6:60.0 GB
+264710:Subnautica:20.0 GB
+315210:Suicide Squad: Kill the Justice League:65.0 GB
+740130:Tales of Arise:45.0 GB
+429660:Tales of Berseria:15.0 GB
+633460:Tannenberg:8.0 GB
+440:Team Fortress 2:15.0 GB
+1778820:TEKKEN 8:100.0 GB
+105600:Terraria:1.0 GB
+250900:The Binding of Isaac: Rebirth:1.2 GB
+306130:The Elder Scrolls Online:95.0 GB
+489830:The Elder Scrolls V: Skyrim:12.5 GB
+1888590:The Last of Us Part I:75.0 GB
+1234568:The Last of Us Part II:80.0 GB
+1029690:The Lord of The Rings: Return to Moria:20.0 GB
+1159870:The Outlast Trials:30.0 GB
+750710:The Sinking City:35.0 GB
+221910:The Stanley Parable:3.0 GB
+20900:The Witcher 2: Assassins of Kings Enhanced Edition:25.0 GB
+292030:The Witcher 3: Wild Hunt:50.4 GB
+518790:theHunter: Call of the Wild:25.0 GB
+1343240:Thymesia:10.0 GB
+1237970:Titanfall 2:45.0 GB
+250820:Total War: PHARAOH:50.0 GB
+1142710:Total War: WARHAMMER III:120.0 GB
+22240:Trackmania Nations Forever:1.0 GB
+1659420:UNCHARTED: Legacy of Thieves Collection:126.0 GB
+391540:Undertale:0.5 GB
+601150:Unravel Two:8.0 GB
+892970:Valheim:1.5 GB
+99939:Valorant:35.0 GB
+1794680:Vampire Survivors:0.5 GB
+242860:Verdun:12.0 GB
+230410:Warframe:52.1 GB
+1361210:Warhammer 40,000: Darktide:50.0 GB
+1774580:Warhammer 40,000: Space Marine 2:75.0 GB
+552500:Warhammer: Vermintide 2:105.0 GB
+501300:What Remains of Edith Finch:5.0 GB
+1938010:WILD HEARTS:80.0 GB
+3162790:Windrose:15.0 GB
+1448440:Wo Long: Fallen Dynasty:60.0 GB
+612880:Wolfenstein II:55.0 GB
+699130:World War Z Aftermath:35.0 GB
+228380:Wreckfest:32.0 GB
+99944:Xenoblade Chronicles 3:15.0 GB
+638970:Yakuza 0:25.0 GB
+870340:Yakuza 3 Remastered:26.0 GB
+1105500:Yakuza 4 Remastered:35.0 GB
+1105510:Yakuza 5 Remastered:23.0 GB
+1344480:Yakuza 6: The Song of Life:40.0 GB
+834530:Yakuza Kiwami:20.0 GB
+927380:Yakuza Kiwami 2:42.0 GB
+1235140:Yakuza: Like a Dragon:40.0 GB
